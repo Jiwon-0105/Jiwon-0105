@@ -1,4 +1,4 @@
-## Hi there 👋
+## 할루용
 
 <!--
 **Jiwon-0105/Jiwon-0105** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
